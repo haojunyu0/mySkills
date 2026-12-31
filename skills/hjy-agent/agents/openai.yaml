@@ -1,0 +1,4 @@
+interface:
+  display_name: "hjy-agent"
+  short_description: "三方提案、会审与验收，按需接入独立生图服务制作图片和配图"
+  default_prompt: "用 $hjy-agent 组织三方讨论，按任务选主持人，给我推荐方案和待拍板事项。"

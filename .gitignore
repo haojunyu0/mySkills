@@ -1,0 +1,39 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.envrc
+.netrc
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+secrets/
+*.local.json
+CodexTriad/
+skills/hjy-agent/**/gemini.json
+skills/hjy-agent/**/deepseek.json
+skills/hjy-agent/**/image.json
+
+# Local tasks, previews and outputs
+work/
+outputs/
+state.json
+.running
+*.prompt.txt
+*.log
+*.tmp
+
+# Development environment
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
